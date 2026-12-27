@@ -12,6 +12,25 @@
     box-sizing: border-box;
     font-family: Arial, sans-serif;
     scroll-behavior: smooth;
+    .popup {
+        display: none;
+        poition: fixed;
+        inet: 0;
+        background: rgba(0, 0, 0, 0.7);
+        z-index: 9999;
+        align-items: center;
+        jutiflcontent: center;
+    }
+
+    .popup-content {
+        background: white;
+        color: black;
+        padding: 30px;
+        border-radius: 15px;
+        max-width: 90%;
+        width; 350px;
+        text-align: center;
+    }
 }
 
 body {
@@ -166,6 +185,7 @@ footer {
     }
 }
 </style>
+    
 </head>
 
 <body>
@@ -221,10 +241,17 @@ footer {
     <h2>Hajde da sarađujemo!</h2>
     <p>Imate ideju? Javite nam se.</p>
 
-   <section id="kontakt">
-       <h2>Kontaktiraj nas</h2>
-       <p>Email: Davidpavlovic1236@gmail.com</p>
-   </section>
+  <div id="kontakt-popup" class="popup">
+      <div class="popup-content">
+          <span onclick="document.getElementByld('kontakt-popup').style.display='none'">x</span>
+          <h2>Kontaktirajte nas</h2>
+
+          <p>Instagram: <a href="https://instagram.com/Pavlov1c_d">@Pavlov1c_d</a></p>
+
+          <p>Email: <a href="mailto:Davidpavlovic1236@gmail.com">Davidpavlovic1236@gmail.com</a></p>
+      </div>
+  </div>
+          
     </a>
 </section>
 
